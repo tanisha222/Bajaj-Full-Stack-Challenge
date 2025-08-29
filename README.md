@@ -6,7 +6,7 @@ It takes user details and a data array as input, processes them via a Node.js ba
 ---
 ## 📸 Demo
 
-1. 📍  https://bajaj-full-stack-challenge-mngy.vercel.app/ (Frontend)
+1. 📍  https://bajaj-full-stack-challenge-mngy.vercel.app/ (Frontend) 
 2. ⚙️  https://bajaj-full-stack-challenge-2.onrender.com (Backend)
 
 ---
